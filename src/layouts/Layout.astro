@@ -1,0 +1,136 @@
+---
+import '../styles/global.css';
+
+interface Props {
+  title: string;
+  description?: string;
+}
+
+const {
+  title,
+  description = "Create AI chat agents in 60 seconds. No coding required. The white-label platform for agencies to sell AI to their clients."
+} = Astro.props;
+
+const siteUrl = "https://mintdemo.ai";
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="generator" content={Astro.generator} />
+
+    <!-- Primary Meta Tags -->
+    <title>{title}</title>
+    <meta name="title" content={title} />
+    <meta name="description" content={description} />
+    <meta name="keywords" content="AI chat agents, white-label AI, agency tools, chatbot platform, AI for agencies, no-code AI, customer service AI" />
+    <meta name="author" content="MintDemo" />
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content={siteUrl} />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:image" content={`${siteUrl}/og-image.jpg`} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="MintDemo - Create AI Agents That Actually Sell" />
+    <meta property="og:site_name" content="MintDemo" />
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta property="twitter:url" content={siteUrl} />
+    <meta property="twitter:title" content={title} />
+    <meta property="twitter:description" content={description} />
+    <meta property="twitter:image" content={`${siteUrl}/og-image.jpg`} />
+    <meta property="twitter:creator" content="@mintdemo" />
+
+    <!-- Canonical -->
+    <link rel="canonical" href={siteUrl} />
+
+    <!-- Theme Color -->
+    <meta name="theme-color" content="#14b8a6" />
+
+    <!-- Preconnect for fonts -->
+    <link rel="preconnect" href="https://fonts.cdnfonts.com" crossorigin />
+
+    <!-- JSON-LD Structured Data for SEO/GEO -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "name": "MintDemo",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "Web",
+        "description": "Create AI chat agents in 60 seconds. The white-label platform for agencies to sell AI to their clients.",
+        "offers": {
+          "@type": "Offer",
+          "price": "79",
+          "priceCurrency": "USD",
+          "priceValidUntil": "2027-12-31"
+        },
+        "aggregateRating": {
+          "@type": "AggregateRating",
+          "ratingValue": "4.9",
+          "ratingCount": "127"
+        },
+        "author": {
+          "@type": "Organization",
+          "name": "MintDemo",
+          "url": "https://mintdemo.ai"
+        }
+      }
+    </script>
+
+    <!-- FAQ Schema for GEO/AI Search optimization -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How long does it take to create an AI agent with MintDemo?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Most agents are ready in under 60 seconds. Just paste a URL, and our AI analyzes the website content, extracts relevant information, and creates a fully trained chatbot."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do I need coding knowledge to use MintDemo?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Absolutely not. MintDemo is designed for agencies without technical AI expertise. If you can copy and paste a URL, you can create an AI agent."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I white-label MintDemo for my agency?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes! Grow and Scale plans include complete white-labeling. Your clients will see your logo, your colors, and your domain with no mention of MintDemo."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What AI models does MintDemo use?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "MintDemo offers GPT-4o Mini for cost-effective, fast responses, and Claude Sonnet 4 for more nuanced, complex conversations."
+            }
+          }
+        ]
+      }
+    </script>
+  </head>
+  <body class="noise-overlay">
+    <slot />
+  </body>
+</html>

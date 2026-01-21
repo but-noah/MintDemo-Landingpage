@@ -1,0 +1,28 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Navbar from '../components/Navbar';
+import Hero from '../components/Hero';
+import HowItWorks from '../components/HowItWorks';
+import Features from '../components/Features';
+import UnfairAdvantage from '../components/UnfairAdvantage';
+import FoundingMember from '../components/FoundingMember';
+// import Pricing from '../components/Pricing'; // Hidden during waitlist phase
+import Waitlist from '../components/Waitlist';
+import FAQ from '../components/FAQ';
+import Footer from '../components/Footer';
+---
+
+<Layout title="MintDemo — Create AI Agents That Actually Sell">
+  <Navbar client:load />
+  <main>
+    <Hero client:load />
+    <HowItWorks client:visible />
+    <Features client:visible />
+    <UnfairAdvantage client:visible />
+    <FoundingMember client:visible />
+    {/* <Pricing client:visible /> */}
+    <Waitlist client:visible />
+    <FAQ client:visible />
+  </main>
+  <Footer />
+</Layout>
